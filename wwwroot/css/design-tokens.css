@@ -1,0 +1,419 @@
+/* ============================================
+   DESIGN TOKENS - Based on brand-guidelines.md
+   ============================================
+   This file contains all design tokens as CSS custom properties.
+   Import this file in your main stylesheet to use these tokens.
+   ============================================ */
+
+:root {
+  /* ============================================
+     COLOR PALETTE
+     ============================================ */
+  
+  /* Primary Colors */
+  --color-primary: #6366f1;
+  --color-primary-dark: #4f46e5;
+  --color-primary-light: #818cf8;
+  
+  /* Secondary Colors */
+  --color-secondary: #64748b;
+  --color-accent: #10b981;
+  --color-purple: #8b5cf6;
+  
+  /* Status Colors */
+  --color-success: #22c55e;
+  --color-warning: #f59e0b;
+  --color-danger: #ef4444;
+  --color-info: #06b6d4;
+  
+  /* Neutral Colors */
+  --color-white: #ffffff;
+  --color-gray-50: #f8fafc;
+  --color-gray-100: #f1f5f9;
+  --color-gray-200: #e2e8f0;
+  --color-gray-300: #cbd5e1;
+  --color-gray-400: #94a3b8;
+  --color-gray-500: #64748b;
+  --color-gray-600: #475569;
+  --color-gray-700: #334155;
+  --color-gray-800: #1e293b;
+  --color-gray-900: #0f172a;
+  
+  /* Semantic Color Aliases (for backward compatibility) */
+  --brand-primary: var(--color-primary);
+  --brand-primary-dark: var(--color-primary-dark);
+  --brand-primary-light: var(--color-primary-light);
+  --brand-secondary: var(--color-secondary);
+  --brand-accent: var(--color-accent);
+  --brand-success: var(--color-success);
+  --brand-danger: var(--color-danger);
+  --brand-warning: var(--color-warning);
+  --brand-info: var(--color-info);
+  --brand-purple: var(--color-purple);
+  --brand-white: var(--color-white);
+  --brand-gray-50: var(--color-gray-50);
+  --brand-gray-100: var(--color-gray-100);
+  --brand-gray-200: var(--color-gray-200);
+  --brand-gray-300: var(--color-gray-300);
+  --brand-gray-400: var(--color-gray-400);
+  --brand-gray-500: var(--color-gray-500);
+  --brand-gray-600: var(--color-gray-600);
+  --brand-gray-700: var(--color-gray-700);
+  --brand-gray-800: var(--color-gray-800);
+  --brand-gray-900: var(--color-gray-900);
+  
+  /* ============================================
+     TYPOGRAPHY
+     ============================================ */
+  
+  /* Font Families */
+  --font-family-primary: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-family-heading: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-family-mono: "SF Mono", Monaco, "Cascadia Code", "Roboto Mono", Consolas, "Courier New", monospace;
+  
+  /* Font Sizes */
+  --font-size-xs: 0.75rem;      /* 12px */
+  --font-size-sm: 0.875rem;     /* 14px */
+  --font-size-base: 1rem;       /* 16px */
+  --font-size-lg: 1.125rem;     /* 18px */
+  --font-size-xl: 1.25rem;      /* 20px */
+  --font-size-2xl: 1.5rem;      /* 24px */
+  --font-size-3xl: 1.875rem;     /* 30px */
+  --font-size-4xl: 2.25rem;     /* 36px */
+  
+  /* Font Weights */
+  --font-weight-light: 300;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  
+  /* Line Heights */
+  --line-height-tight: 1.2;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.6;
+  --line-height-loose: 2;
+  
+  /* Heading Styles */
+  --heading-h1-size: var(--font-size-4xl);      /* 2.25rem / 36px */
+  --heading-h1-weight: var(--font-weight-bold);  /* 700 */
+  --heading-h1-line-height: var(--line-height-tight);
+  
+  --heading-h2-size: var(--font-size-3xl);       /* 1.875rem / 30px */
+  --heading-h2-weight: var(--font-weight-semibold); /* 600 */
+  --heading-h2-line-height: var(--line-height-tight);
+  
+  --heading-h3-size: var(--font-size-2xl);       /* 1.5rem / 24px */
+  --heading-h3-weight: var(--font-weight-semibold); /* 600 */
+  --heading-h3-line-height: var(--line-height-tight);
+  
+  --heading-h4-size: var(--font-size-xl);       /* 1.25rem / 20px */
+  --heading-h4-weight: var(--font-weight-semibold); /* 600 */
+  --heading-h4-line-height: var(--line-height-tight);
+  
+  /* Body Text */
+  --body-font-size: var(--font-size-base);      /* 1rem / 16px */
+  --body-font-weight: var(--font-weight-normal); /* 400 */
+  --body-line-height: var(--line-height-relaxed); /* 1.6 */
+  
+  /* Small Text */
+  --small-font-size: var(--font-size-sm);       /* 0.875rem / 14px */
+  --extra-small-font-size: var(--font-size-xs); /* 0.75rem / 12px */
+  
+  /* ============================================
+     SPACING SCALE
+     ============================================ */
+  
+  --spacing-0: 0;
+  --spacing-xs: 0.25rem;   /* 4px */
+  --spacing-sm: 0.5rem;    /* 8px */
+  --spacing-md: 1rem;      /* 16px */
+  --spacing-lg: 1.5rem;    /* 24px */
+  --spacing-xl: 2rem;      /* 32px */
+  --spacing-2xl: 3rem;     /* 48px */
+  --spacing-3xl: 4rem;     /* 64px */
+  --spacing-4xl: 6rem;     /* 96px */
+  
+  /* ============================================
+     BORDER RADIUS
+     ============================================ */
+  
+  --radius-none: 0;
+  --radius-sm: 0.25rem;    /* 4px */
+  --radius-md: 0.5rem;    /* 8px */
+  --radius-lg: 0.75rem;    /* 12px */
+  --radius-xl: 1rem;       /* 16px */
+  --radius-2xl: 1.5rem;    /* 24px */
+  --radius-full: 9999px;   /* Fully rounded */
+  
+  /* ============================================
+     SHADOWS
+     ============================================ */
+  
+  --shadow-none: none;
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  --shadow-2xl: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  
+  /* ============================================
+     TRANSITIONS
+     ============================================ */
+  
+  --transition-fast: 150ms ease-in-out;
+  --transition-base: 250ms ease-in-out;
+  --transition-slow: 350ms ease-in-out;
+  --transition-all: all var(--transition-base);
+  
+  /* ============================================
+     COMPONENT TOKENS
+     ============================================ */
+  
+  /* Dashboard Layout */
+  --dashboard-sidebar-width: 280px;
+  --dashboard-header-height: 80px;
+  --dashboard-background: var(--color-gray-50);
+  
+  /* Cards */
+  --card-border-radius: var(--radius-lg);      /* 0.75rem / 12px */
+  --card-padding: var(--spacing-lg);            /* 1.5rem / 24px */
+  --card-border: 1px solid var(--color-gray-200);
+  --card-shadow: var(--shadow-sm);
+  --card-shadow-hover: var(--shadow-md);
+  --card-background: var(--color-white);
+  
+  /* Buttons */
+  --button-border-radius: var(--radius-md);     /* 0.5rem / 8px */
+  --button-padding-y: var(--spacing-sm);        /* 0.5rem / 8px */
+  --button-padding-x: var(--spacing-lg);       /* 1.5rem / 24px */
+  --button-font-weight: var(--font-weight-medium); /* 500 */
+  --button-transition: var(--transition-all);
+  --button-font-size: var(--font-size-base);
+  
+  /* Forms */
+  --input-border-radius: var(--radius-md);      /* 0.5rem / 8px */
+  --input-padding-y: var(--spacing-sm);        /* 0.5rem / 8px */
+  --input-padding-x: var(--spacing-md);       /* 1rem / 16px */
+  --input-border: 1px solid var(--color-gray-300);
+  --input-border-focus: 1px solid var(--color-primary);
+  --input-shadow-focus: 0 0 0 3px rgba(99, 102, 241, 0.1);
+  --input-background: var(--color-white);
+  --input-background-focus: var(--color-white);
+  
+  /* Tables */
+  --table-border: 1px solid var(--color-gray-200);
+  --table-header-background: var(--color-gray-100);
+  --table-header-font-weight: var(--font-weight-semibold);
+  --table-cell-padding: var(--spacing-md);
+  
+  /* Navigation */
+  --nav-link-padding: var(--spacing-md) var(--spacing-lg);
+  --nav-link-border-radius: var(--radius-lg);
+  --nav-link-transition: var(--transition-all);
+  
+  /* Icons */
+  --icon-size-sm: 16px;
+  --icon-size-base: 20px;
+  --icon-size-lg: 24px;
+  --icon-size-xl: 32px;
+  --icon-stroke-width: 2px;
+  
+  /* ============================================
+     Z-INDEX SCALE
+     ============================================ */
+  
+  --z-index-base: 0;
+  --z-index-dropdown: 1000;
+  --z-index-sticky: 1020;
+  --z-index-fixed: 1030;
+  --z-index-modal-backdrop: 1040;
+  --z-index-modal: 1050;
+  --z-index-popover: 1060;
+  --z-index-tooltip: 1070;
+  
+  /* ============================================
+     BREAKPOINTS (for reference - use in media queries)
+     ============================================ */
+  
+  /* Mobile: < 768px */
+  /* Tablet: 768px - 1199px */
+  /* Desktop: ≥ 1200px */
+  
+  --breakpoint-sm: 576px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 992px;
+  --breakpoint-xl: 1200px;
+  --breakpoint-2xl: 1400px;
+  
+  /* ============================================
+     OPACITY
+     ============================================ */
+  
+  --opacity-0: 0;
+  --opacity-25: 0.25;
+  --opacity-50: 0.5;
+  --opacity-75: 0.75;
+  --opacity-100: 1;
+  
+  /* ============================================
+     LAYOUT
+     ============================================ */
+  
+  --container-max-width: 1200px;
+  --container-padding: var(--spacing-md);
+  
+  /* ============================================
+     BRACKET THEME TOKENS (brand-guidelines2.md)
+     ============================================ */
+  
+  /* Header & Navigation */
+  --bracket-header-bg: #2f4050;
+  --bracket-header-text: #ffffff;
+  --bracket-header-border: #293846;
+  --bracket-header-height: 60px;
+  
+  /* Sidebar */
+  --bracket-sidebar-bg: #293846;
+  --bracket-sidebar-text: #a7b1c2;
+  --bracket-sidebar-text-active: #ffffff;
+  --bracket-sidebar-icon: #c8cccf;
+  --bracket-sidebar-active: #1ab394;
+  --bracket-sidebar-divider: #e7eaec;
+  --bracket-sidebar-width: 220px;
+  --bracket-sidebar-link-padding: 14px 20px;
+  --bracket-sidebar-link-height: 48px;
+  
+  /* Content Area */
+  --bracket-content-bg: #f3f3f4;
+  --bracket-panel-bg: #ffffff;
+  --bracket-border: #e7eaec;
+  
+  /* Accent Colors */
+  --bracket-primary: #1ab394;
+  --bracket-success: #1ab394;
+  --bracket-info: #1c84c6;
+  --bracket-warning: #f8ac59;
+  --bracket-danger: #ed5565;
+  --bracket-secondary: #6c757d;
+  
+  /* Text Colors */
+  --bracket-text-primary: #676a6c;
+  --bracket-text-secondary: #a7b1c2;
+  --bracket-text-muted: #999999;
+  --bracket-link-color: #1ab394;
+  --bracket-link-hover: #18a689;
+  
+  /* Neutral Colors */
+  --bracket-white: #ffffff;
+  --bracket-light-gray-1: #f3f3f4;
+  --bracket-light-gray-2: #e7eaec;
+  --bracket-medium-gray: #a7b1c2;
+  --bracket-dark-gray-1: #676a6c;
+  --bracket-dark-gray-2: #293846;
+  --bracket-dark-gray-3: #2f4050;
+  
+  /* Typography - Bracket Theme */
+  --bracket-font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --bracket-font-size-base: 14px; /* 0.875rem */
+  --bracket-font-size-small: 12px; /* 0.75rem */
+  --bracket-font-size-xs: 11px; /* 0.6875rem */
+  --bracket-line-height: 1.42857;
+  
+  /* Spacing - Bracket Theme (Bootstrap 3 based) */
+  --bracket-spacing-xs: 5px; /* 0.3125rem */
+  --bracket-spacing-sm: 10px; /* 0.625rem */
+  --bracket-spacing-md: 15px; /* 0.9375rem */
+  --bracket-spacing-lg: 20px; /* 1.25rem */
+  --bracket-spacing-xl: 30px; /* 1.875rem */
+  --bracket-spacing-2xl: 40px; /* 2.5rem */
+  
+  /* Border Radius - Bracket Theme */
+  --bracket-radius-none: 0;
+  --bracket-radius-sm: 3px; /* 0.1875rem */
+  --bracket-radius-md: 4px; /* 0.25rem */
+  --bracket-radius-lg: 6px; /* 0.375rem */
+  --bracket-radius-round: 50%;
+  
+  /* Shadows - Bracket Theme */
+  --bracket-shadow-none: none;
+  --bracket-shadow-subtle: 0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24);
+  --bracket-shadow-medium: 0 3px 6px rgba(0, 0, 0, 0.16), 0 3px 6px rgba(0, 0, 0, 0.23);
+  --bracket-shadow-large: 0 10px 20px rgba(0, 0, 0, 0.19), 0 6px 6px rgba(0, 0, 0, 0.23);
+  
+  /* Buttons - Bracket Theme */
+  --bracket-button-primary-bg: #1ab394;
+  --bracket-button-primary-text: #ffffff;
+  --bracket-button-primary-border: none;
+  --bracket-button-primary-radius: 3px;
+  --bracket-button-primary-padding: 6px 12px;
+  --bracket-button-primary-font-size: 14px;
+  --bracket-button-primary-font-weight: 400;
+  
+  --bracket-button-default-bg: #ffffff;
+  --bracket-button-default-text: #676a6c;
+  --bracket-button-default-border: 1px solid #e7eaec;
+  --bracket-button-default-radius: 3px;
+  
+  /* Forms - Bracket Theme */
+  --bracket-input-bg: #ffffff;
+  --bracket-input-border: 1px solid #e7eaec;
+  --bracket-input-radius: 3px;
+  --bracket-input-padding: 6px 12px;
+  --bracket-input-height: 34px;
+  --bracket-input-focus-border: 1px solid #1ab394;
+  --bracket-input-focus-shadow: inset 0 1px 1px rgba(0,0,0,.075), 0 0 8px rgba(26, 179, 148, 0.6);
+  
+  /* Tables - Bracket Theme */
+  --bracket-table-bg: #ffffff;
+  --bracket-table-border: 1px solid #e7eaec;
+  --bracket-table-header-bg: #f3f3f4;
+  --bracket-table-header-text: #676a6c;
+  --bracket-table-row-hover: #f9f9f9;
+  --bracket-table-cell-padding: 8px;
+  
+  /* Panels/Cards - Bracket Theme */
+  --bracket-panel-bg: #ffffff;
+  --bracket-panel-border: 1px solid #e7eaec;
+  --bracket-panel-radius: 0; /* Square corners, flat design */
+  --bracket-panel-padding: 15px;
+  --bracket-panel-margin-bottom: 20px;
+  --bracket-panel-shadow: var(--bracket-shadow-subtle);
+  
+  /* Badges & Labels - Bracket Theme */
+  --bracket-badge-bg: #1ab394;
+  --bracket-badge-text: #ffffff;
+  --bracket-badge-radius: 10px;
+  --bracket-badge-padding: 3px 8px;
+  --bracket-badge-font-size: 11px;
+  
+  /* Alerts - Bracket Theme */
+  --bracket-alert-success-bg: #d4edda;
+  --bracket-alert-success-border: #c3e6cb;
+  --bracket-alert-success-text: #155724;
+  --bracket-alert-info-bg: #d1ecf1;
+  --bracket-alert-info-border: #bee5eb;
+  --bracket-alert-info-text: #0c5460;
+  --bracket-alert-warning-bg: #fff3cd;
+  --bracket-alert-warning-border: #ffeaa7;
+  --bracket-alert-warning-text: #856404;
+  --bracket-alert-danger-bg: #f8d7da;
+  --bracket-alert-danger-border: #f5c6cb;
+  --bracket-alert-danger-text: #721c24;
+  
+  /* Transitions - Bracket Theme */
+  --bracket-transition-fast: 150ms ease-in-out;
+  --bracket-transition-base: 250ms ease-in-out;
+  --bracket-transition-slow: 350ms ease-in-out;
+}
+
+/* ============================================
+   DARK MODE TOKENS (for future use)
+   ============================================ */
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Dark mode tokens can be defined here when needed */
+    /* Currently not implemented - placeholder for future */
+  }
+}
